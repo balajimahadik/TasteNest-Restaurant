@@ -12,7 +12,7 @@ The project demonstrates frontend development skills, structured web design, and
 
 ## 🌐 Live Demo
 
-[![Live Demo](https://img.shields.io/badge/Visit-Live_Website-success?style=for-the-badge)](https://balajimahadik.github.io/TasteNest-Restaurant/)
+[![Live Demo](https://animated-tartufo-4a754a.netlify.app/)
 
 🔗 **Website:** https://balajimahadik.github.io/TasteNest-Restaurant/
 
