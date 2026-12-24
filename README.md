@@ -14,7 +14,7 @@ The project demonstrates frontend development skills, structured web design, and
 
 [![Live Demo](https://animated-tartufo-4a754a.netlify.app/)
 
-🔗 **Website:** https://balajimahadik.github.io/TasteNest-Restaurant/
+🔗 **Website:** https://animated-tartufo-4a754a.netlify.app/
 
 ## ✨ Key Features
 
