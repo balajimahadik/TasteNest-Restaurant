@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-image: url(/Images/background\ image.jpg);
+    background-size: cover;
+    color:rgb(51,51,51);
+}
+
+header {
+    background: rgb(17, 17, 17);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 0;
+}
+
+.logo {
+    color: rgb(255, 183, 3);
+    font-size: 30px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.active {
+    color: rgb(255, 183, 3);
+}
+
+.chef-section {
+    width: 100%;
+    padding: 30px 8%;
+    text-align: center;
+}
+
+.menu h2 {
+    margin-bottom: 50px;
+    padding: 1rem 0;
+    font-size: 2.4rem;
+    font-weight: 400;
+    font-style: normal;
+    color: black;
+    text-shadow: 1px 1px 1px black;
+    position: relative;
+}
+
+.chef-section h1 {
+    margin-bottom: 50px;
+    padding: 1rem 0;
+    font-size: 2.4rem;
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(251, 248, 248);
+    text-shadow: 1px 1px 1px black;
+    position: relative;
+      background: linear-gradient(to right, orange,rgb(232, 107, 12),red,pink,yellow,bisque);
+    border-radius: 50px;
+    border: 2px solid rgb(14, 13, 13);
+}
+
+
+
+.chef-container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+.chef-card {
+    width: 260px;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+    transition: .4s;
+    border-radius:50px;
+    border: 2px solid rgb(218, 167, 59);
+}
+
+.chef-card:hover {
+    transform: translateY(-10px);
+}
+
+.chef-img {
+    width: 170px;
+    height: 170px;
+    margin: auto;
+    overflow: hidden;
+    border: 2px solid rgb(197, 157, 95);
+}
+
+.chef-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.chef-card h2 {
+    margin-top: 20px;
+    color: rgb(51, 51, 51);
+}
+
+.chef-card h4 {
+    color: rgb(197, 157, 95);
+    margin: 10px 0;
+}
+
+.chef-card span {
+    display: inline-block;
+    background: rgb(249, 75, 48);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 20px;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+@media(max-width:768px) {
+
+    .chef-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
